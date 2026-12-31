@@ -161,3 +161,8 @@ integrates forces and moments in six degrees of freedom at 240 Hz,
 independently of rendering. SDL3 handles the window, controls, and
 synthesized engine and wind sounds. Cairo draws the panel and scenery
 over a terrain surface sampled from the camera's perspective.
+
+## Authors
+
+- Marc Schwarzschild — Project conception, design, and flight testing.
+- Amelia (OpenAI Codex) — Software design, implementation, and documentation.
